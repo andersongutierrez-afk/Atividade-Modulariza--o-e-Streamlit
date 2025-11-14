@@ -2,6 +2,8 @@ import streamlit as st
 from backend.f1_buscar_piloto import buscar_piloto_por_numero
 from backend.f1_listar_pilotos import listar_pilotos
 
+
+
 def main():
     st.title("Consulta Fórmula 1")
 

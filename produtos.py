@@ -4,6 +4,8 @@ from backend.listar_produtos import listar
 from backend.atualizar_produtos import atualizar
 from backend.deletar_produtos import deletar
 
+
+
 def main():
     st.title("Sistema de Produtos")
 
@@ -11,8 +13,8 @@ def main():
 
     if menu == "Cadastrar":
         nome = st.text_input("Nome")
-        preco = st.number_input("Preço", min_value=0.0)
-        estoque = st.number_input("Estoque", min_value=0)
+        preco = st.number_input("Preço", min_value=0.0, step=0.5)
+        estoque = st.number_input("Estoque", min_value=0, step=1)
         if st.button("Salvar"):
             cadastrar(nome, preco, estoque)
             st.write("Produto cadastrado.")
